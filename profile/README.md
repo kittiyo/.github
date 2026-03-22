@@ -43,4 +43,9 @@ Feel free to contribute, fork, and improve it 🚀
 
 ---
 
+## Deployment
+
+- refer [https://github.com/kittiyo/.github/wiki/Deployment](https://github.com/kittiyo/.github/wiki/Deployment)
+---
+
 Kittiyo? Did you get your photos? 😉
